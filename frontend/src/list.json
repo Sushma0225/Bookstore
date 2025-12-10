@@ -1,0 +1,82 @@
+[
+    {
+        "id":1,
+        "name":"Science Fiction",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 0,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":2,
+        "name":"Mathematics",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 80,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":3,
+        "name":"computer Science",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 60,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":4,
+        "name":"History",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 30,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":5,
+        "name":"Geography",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 50,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":6,
+        "name":"Literature",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 70,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":7,
+        "name":"Art",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 90,
+        "category":"Free",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },      
+        {
+        "id":8,
+        "name":"Biology",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 40,
+        "category":"Paid",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":9,
+        "name":"Chemistry",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 20,
+        "category":"Paid",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    },
+        {
+        "id":10,
+        "name":"Physics",
+        "description":"Books that explore imaginative and futuristic concepts." ,
+        "price": 10,
+        "category":"Paid",
+        "image": "https://classroomclipart.com/image/static7/preview2/stack-of-books-from-a-school-library-clip-art-59400.jpg"
+    }
+]
